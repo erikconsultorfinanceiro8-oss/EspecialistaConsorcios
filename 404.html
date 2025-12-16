@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erik Simon - Especialista em Consórcios</title>
+    <script>
+        // Redirecionar para index.html para SPA funcionar no GitHub Pages
+        var pathSegments = window.location.pathname.split('/').filter(Boolean);
+        var repo = pathSegments[0];
+        var path = '/' + pathSegments.slice(1).join('/');
+        
+        // Se houver um repositório, redirecionar com o caminho correto
+        if (repo && repo !== 'erik-simon-github') {
+            window.location.replace('/' + repo + '/index.html?p=' + path);
+        } else {
+            window.location.replace('/index.html?p=' + path);
+        }
+    </script>
+</head>
+<body>
+    Redirecionando...
+</body>
+</html>
